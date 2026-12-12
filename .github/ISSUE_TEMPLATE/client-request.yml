@@ -1,0 +1,57 @@
+name: "Demande client — correction de bug / script"
+description: "Décris ton problème : tu recevras un premier avis gratuit (cause probable + plan + prix fixe) avant tout paiement."
+title: "[Client] "
+labels: ["help wanted"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Ton problème en quelques mots"
+      description: "Qu'est-ce qui bloque ? Depuis quand ? Sur quel projet ?"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: "Code, logs d'erreur et étapes pour reproduire"
+      description: "Colle le message d'erreur complet et le code concerné (supprime tout secret : mots de passe, clés API, tokens...)."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Résultat attendu"
+    validations:
+      required: true
+  - type: dropdown
+    id: service
+    attributes:
+      label: "Service demandé"
+      options:
+        - "Correction de bug JavaScript / Node.js (des 10 USDT)"
+        - "Script d'automatisation sur mesure (devis gratuit)"
+        - "Revue de code (des 15 USDT)"
+    validations:
+      required: true
+  - type: dropdown
+    id: budget
+    attributes:
+      label: "Budget envisagé"
+      options:
+        - "10 USDT"
+        - "15 USDT"
+        - "20-50 USDT"
+        - "A discuter apres l'analyse gratuite"
+  - type: dropdown
+    id: payment
+    attributes:
+      label: "Moyen de paiement"
+      options:
+        - "USDT (BEP20) — 0x9e4b905E81B088C379b08596543B7f9c688f50a0"
+        - "PayPal (sur demande)"
+    validations:
+      required: true
+  - type: textarea
+    id: contact
+    attributes:
+      label: "Comment te recontacter si besoin (optionnel)"
