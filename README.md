@@ -29,18 +29,23 @@ Je travaille en asynchrone : tu m'envoies ton problème (code + logs d'erreur), 
 
 ## 🔁 Comment je travaille
 
-1. **Tu décris le problème** — code concerné + message d'erreur ou comportement attendu (ouvre une issue sur ce profil)
+1. **Tu décris le problème** — code concerné + message d'erreur ou comportement attendu ([formulaire de demande](https://github.com/digitopia376-sketch/digitopia376-sketch/issues/new?template=client-request.yml) ou issue libre sur ce profil)
 2. **Je réponds gratuitement** — cause probable, plan d'action et prix fixe, avant tout paiement
 3. **Tu valides, puis paiement** — USDT (BEP20) ou PayPal sur demande
 4. **Je livre** — code final + explication ; tu m'envoies ton hash de transaction (tx), je confirme la réception et j'assure le support correctif de la livraison
 
-## 📌 Notes publiques sélectionnées
+## 📌 Travaux vérifiés sélectionnés
 
-Extraits de mes Gists publics (veille technique et notes de travail sur l'écosystème Node.js) :
+Chaque solution ci-dessous est publiée avec son **test exécuté avant publication** (code + test + résultat dans le Gist) :
 
-- [Node 22 broke `readdir` on Windows UNC paths](https://gist.github.com/digitopia376-sketch/393f0f9e4041a74ca9c4a57ecd27c807)
-- [Immutable ArrayBuffer's are almost here. Are we ready?](https://gist.github.com/digitopia376-sketch/2b716b53440ddcae605d3fbc874ae727)
-- [GitHub Actions Cache rate limits](https://gist.github.com/digitopia376-sketch/8e00ead659fb79a2fdd6e0c639c75127)
+- [`Buffer.concat` / `Buffer.copy` produisent des résultats invalides en silence](https://gist.github.com/digitopia376-sketch/960159ba37fbde8271001da3d42ebe4b) — `safeConcat` avec garde-fous
+- [`pipeline` appelle `end` deux fois](https://gist.github.com/digitopia376-sketch/2aae75879c72955a324565484488a098) — `SafeWritable` idempotent
+- [Deadlock à l'arrêt du processus](https://gist.github.com/digitopia376-sketch/a929bc496366b03d11283bf42fc4e5c7) — `GracefulTracker`, extinction propre et bornée
+- [`fs.rm` incohérent avec `force` sous Windows](https://gist.github.com/digitopia376-sketch/c70cf5bf61406ffa292b3331e1f110c7) — wrapper `safeRm` prévisible
+- [`--enable-source-maps` trop lent sur les gros fichiers](https://gist.github.com/digitopia376-sketch/7004805ecffc08c1f9782e009f2ac2db) — cache de sourcemaps
+- [`Writer` incapable de traiter un `ArrayBuffer`](https://gist.github.com/digitopia376-sketch/5b3672924005561d4a8fe1dfb524af8f) — conversion sûre avant écriture
+
+
 
 ## 💳 Paiement
 
@@ -56,7 +61,7 @@ Extraits de mes Gists publics (veille technique et notes de travail sur l'écosy
 
 ## 📬 Me contacter
 
-Ouvre une **issue** sur ce profil en décrivant ton problème — je réponds personnellement, en **français ou en anglais**, avec un premier avis gratuit.
+Ouvre une **demande** via le [formulaire client](https://github.com/digitopia376-sketch/digitopia376-sketch/issues/new?template=client-request.yml) (problème, repro, budget, paiement) ou une issue libre sur ce profil — je réponds personnellement, en **français ou en anglais**, avec un premier avis gratuit.
 
 ---
 
