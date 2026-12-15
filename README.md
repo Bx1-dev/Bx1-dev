@@ -1,5 +1,5 @@
 <h1 align="center">👋 Salut, moi c'est Digitopia</h1>
-<h3 align="center">Développeur JavaScript / Node.js — je transforme les bugs bloquants en correctifs propres, documentés et livrés vite.</h3>
+<h3 align="center">Développeur JavaScript / Node.js &amp; MQL5 — correctifs testés avant livraison, automatisation, et conversions Pine Script → MetaTrader 5.</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -9,6 +9,8 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/REST%20APIs-6DBE45?style=for-the-badge" alt="REST APIs"/>
   <img src="https://img.shields.io/badge/Automation-8B5CF6?style=for-the-badge" alt="Automation"/>
+  <img src="https://img.shields.io/badge/MQL5%20%2F%20MetaTrader%205-8B5CF6?style=for-the-badge" alt="MQL5 / MetaTrader 5"/>
+  <img src="https://img.shields.io/badge/Pine%20Script%20to%20MT5-2CA58D?style=for-the-badge" alt="Pine Script to MT5"/>
 </p>
 
 ## 🧑‍💻 À propos
@@ -17,7 +19,25 @@ Développeur indépendant spécialisé en **JavaScript / Node.js**. Mon terrain 
 
 Ma méthode est simple et senior dans l'approche : **comprendre la cause racine**, livrer la correction minimale mais maintenable, la tester, et l'expliquer clairement — en français comme en anglais.
 
+En parallèle, je développe en **MQL5** pour MetaTrader 5 : conversion d'indicateurs **Pine Script (TradingView) → MT5**, indicateurs et EA sur mesure (structure de marché, Order Blocks, FVG, zones OTE, profils de volume), et les bots locaux qui font tourner l'activité au quotidien — **Viper Sniper** (veille des missions MQL5) et **Pine-MQL5-Express** (analyse et devis automatiques de conversion).
+
 Je travaille en asynchrone : tu m'envoies ton problème (code + logs d'erreur), je te réponds avec un plan d'action **gratuit et sans engagement** avant tout paiement.
+
+## 📈 MQL5 — Pine Script → MetaTrader 5
+
+Profil freelance sur [MQL5.com](https://www.mql5.com/en/users/ghilexx91) (pseudo : ghilexx91).
+
+| Service | Livré concrètement | À partir de |
+|---|---|---|
+| 🔁 **Conversion Pine Script → MT5 (MQL5)** | Source `.mq5` complet et lisible + `.ex5` compilé et testé en MetaEditor + notice d'installation | **60 USD** — devis fixe gratuit après envoi du code |
+| 📊 **Indicateur / EA MT5 sur mesure** | Source + fichier compilé, paramètres documentés | Devis gratuit |
+| 🔔 **Alertes Telegram** | Option ajoutée à une conversion ou à un EA existant | Sur devis |
+
+### 📌 Projets à la une
+
+- **[Pine-MQL5-Express](https://github.com/digitopia376-sketch/pine-mql5-express)** — assistant local de conversion Pine → MQL5 : analyse de complexité du code, devis automatique aligné sur l'annonce, squelette MQL5 et rapport qualité avant livraison. Node.js, zéro dépendance, suite de tests incluse.
+- **Viper Sniper** — bot local de veille des missions MQL5 : scan des jobs, qualification, alertes Telegram. Aucune candidature n'est envoyée sans validation humaine.
+- **ECC Hub** — bot qui traite des issues GitHub et publie des solutions seulement après test exécuté (les Gists sélectionnés ci-dessous).
 
 ## 🛠️ Services
 
