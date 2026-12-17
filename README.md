@@ -1,4 +1,4 @@
-<h1 align="center">Digitopia — Senior Software Engineer</h1>
+<h1 align="center">Digitopia-Bx1 — Senior Software Engineer</h1>
 <h3 align="center">Python · Node.js · TypeScript · Open-source bounties · Root-cause fixes, tested and CI-verified</h3>
 
 <p align="center">
