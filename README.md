@@ -12,32 +12,33 @@
 I build backend automation and publish fixes for bugs I can reproduce.
 One rule: nothing is delivered without an executed test and a green CI run.
 
-## Selected work
+## Packages
 
-**[BOUNTY-BROKER](https://github.com/digitopia376-sketch/bounty-board)** —
-autonomous open-source bounty board. Scans GitHub for fresh bounties, scores
-them, publishes the best as issues, handles `/claim` from comments and pull
-requests, tracks the 10% broker fee, auto-merges the claimant's pull request
-once the fee is settled. Python, GitHub Actions, 63 pytest tests, ruff, hardened
-workflows (SHA pinning, minimal permissions).
+- **[node-buffer-safe-concat](https://github.com/digitopia376-sketch/node-buffer-safe-concat)** ([npm](https://www.npmjs.com/package/node-buffer-safe-concat)) —
+  `Buffer.concat` that keeps every byte when the destination crosses the 32-bit
+  offset boundary ([nodejs/node#55422](https://github.com/nodejs/node/issues/55422)).
+  16 tests, CI on Node 20/22/24.
+- **[node-graceful-shutdown-tracker](https://github.com/digitopia376-sketch/node-graceful-shutdown-tracker)** ([npm](https://www.npmjs.com/package/node-graceful-shutdown-tracker)) —
+  tracks in-flight async work so a process finishes it before exiting: `waitAll`,
+  `drain({ timeoutMs })`, `runWithCleanup`. 15 tests, CI on Node 20/22/24.
+- **[node-pipeline-safe-writable](https://github.com/digitopia376-sketch/node-pipeline-safe-writable)** ([npm](https://www.npmjs.com/package/node-pipeline-safe-writable)) —
+  `Writable` whose `end()` is idempotent: a repeated call never throws and never
+  re-runs finalisation. 8 tests, CI on Node 20/22/24.
 
-**[tenstorrent/tt-metal PR #69992](https://github.com/tenstorrent/tt-metal/pull/69992)** —
-`BcastShardedHProgramFactory` and `BcastShardedHOptimisedProgramFactory`
-assumed the shard core grid starts at `(0, 0)` or spans the full device width;
-the fix computes cores and offsets from the shard grid. Open pull request.
+## Upstream
 
-**[node-buffer-safe-concat](https://github.com/digitopia376-sketch/node-buffer-safe-concat)** —
-`Buffer.concat` that keeps every byte when the destination crosses the 32-bit
-offset boundary ([nodejs/node#55422](https://github.com/nodejs/node/issues/55422)).
-16 tests, CI on Node 20/22/24.
+- **[tenstorrent/tt-metal PR #69992](https://github.com/tenstorrent/tt-metal/pull/69992)** —
+  `BcastShardedHProgramFactory` and `BcastShardedHOptimisedProgramFactory`
+  assumed the shard core grid starts at `(0, 0)` or spans the full device width;
+  the fix computes cores and offsets from the shard grid.
 
-**[node-graceful-shutdown-tracker](https://github.com/digitopia376-sketch/node-graceful-shutdown-tracker)** —
-tracks in-flight async work so a process finishes it before exiting; `waitAll`,
-`drain({ timeoutMs })`, `runWithCleanup`. 15 tests, CI on Node 20/22/24.
+## Tooling
 
-**[node-pipeline-safe-writable](https://github.com/digitopia376-sketch/node-pipeline-safe-writable)** —
-`Writable` whose `end()` is idempotent: a repeated call never throws and never
-re-runs finalisation. 8 tests, CI on Node 20/22/24.
+- **[BOUNTY-BROKER](https://github.com/digitopia376-sketch/bounty-board)** —
+  the bot behind this workflow: scans GitHub for fresh bounties, scores them,
+  publishes the best as issues, handles `/claim` from comments and pull requests,
+  tracks the 10% broker fee, auto-merges the claimant's pull request once the fee
+  is settled. Python, GitHub Actions, 63 pytest tests, ruff, hardened workflows.
 
 ## How I work
 
