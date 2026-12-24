@@ -53,3 +53,7 @@ One rule: nothing is delivered without an executed test and a green CI run.
   or on any repository above.
 - Bounty fees and services: Binance UID `747986613` or
   [PayPal](https://www.paypal.com/ncp/payment/FB54J5R88RWFQ) (amount of your choice).
+
+<p align="center">
+  <img src="github-contribution-grid-snake.svg" alt="Contribution grid snake animation" width="880" />
+</p>
