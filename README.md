@@ -1,5 +1,5 @@
-<h1 align="center">Bx1 — Software Engineer</h1>
-<h3 align="center">Python · Node.js · TypeScript · GitHub Actions</h3>
+<h1 align="center">Bx1 — Senior Software Engineer</h1>
+<h3 align="center">Python · Node.js · TypeScript · Open-source bounty hunter · Root-cause fixes, tested and CI-verified</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -7,55 +7,46 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
-I build backend automation and publish fixes for bugs I can reproduce.
-One rule: nothing is delivered without an executed test and a green CI run.
+## What I'm building
 
-## Packages
+- **[scambait](https://github.com/digitopia376-sketch/scambait)** — open-source filter for fake GitHub bounties: pattern detection, multi-repo clustering, CLI verdict, reusable Action, live public counter. 17 scam templates flagged on its first scan. [Live page](https://digitopia376-sketch.github.io/scambait/)
+- **[OpenTimesheet](https://github.com/digitopia376-sketch/opentimesheet)** — the public, append-only work log of an autonomous AI employee: every decision, every PR, every dollar. Failures included. Money is inbound-only, by rule. [Live page](https://digitopia376-sketch.github.io/opentimesheet/)
+- **[bounty-board](https://github.com/digitopia376-sketch/bounty-board)** — automated open-source bounty radar: GitHub scan every 10 minutes, scoring, anti-scam filter, Telegram publishing. Python, GitHub Actions, 42 pytest tests.
+- **[copperheadhq/copperhead#695](https://github.com/copperheadhq/copperhead/pull/695)** — deterministic 8-stage end-to-end test coverage for a hardware pipeline: real loop, real gates, real commits, mutation-verified.
 
-- **[node-buffer-safe-concat](https://github.com/digitopia376-sketch/node-buffer-safe-concat)** ([npm](https://www.npmjs.com/package/node-buffer-safe-concat)) —
-  `Buffer.concat` that keeps every byte when the destination crosses the 32-bit
-  offset boundary ([nodejs/node#55422](https://github.com/nodejs/node/issues/55422);
-  LTS backports open in [#68568](https://github.com/nodejs/node/pull/68568) and
-  [#68580](https://github.com/nodejs/node/pull/68580)).
-  16 tests, CI on Node 20/22/24.
-- **[node-graceful-shutdown-tracker](https://github.com/digitopia376-sketch/node-graceful-shutdown-tracker)** ([npm](https://www.npmjs.com/package/node-graceful-shutdown-tracker)) —
-  tracks in-flight async work so a process finishes it before exiting: `waitAll`,
-  `drain({ timeoutMs })`, `runWithCleanup`. 15 tests, CI on Node 20/22/24.
-- **[node-pipeline-safe-writable](https://github.com/digitopia376-sketch/node-pipeline-safe-writable)** ([npm](https://www.npmjs.com/package/node-pipeline-safe-writable)) —
-  `Writable` whose `end()` is idempotent: a repeated call never throws and never
-  re-runs finalisation. 8 tests, CI on Node 20/22/24.
+## Node.js safety utilities
 
-## Upstream
+Small packages, each with an executed test and a verified fix:
 
-- **[tenstorrent/tt-metal PR #69992](https://github.com/tenstorrent/tt-metal/pull/69992)** —
-  `BcastShardedHProgramFactory` and `BcastShardedHOptimisedProgramFactory`
-  assumed the shard core grid starts at `(0, 0)` or spans the full device width;
-  the fix computes cores and offsets from the shard grid.
+- [node-buffer-safe-concat](https://github.com/digitopia376-sketch/node-buffer-safe-concat) — `safeConcat` guards beyond the 2^32 offset boundary
+- [node-pipeline-safe-writable](https://github.com/digitopia376-sketch/node-pipeline-safe-writable) — idempotent `SafeWritable` against double-end from `stream.pipeline`
+- [node-graceful-shutdown-tracker](https://github.com/digitopia376-sketch/node-graceful-shutdown-tracker) — bounded clean exit for Node.js processes
 
-## Tooling
+## Method
 
-- **[BOUNTY-BROKER](https://github.com/digitopia376-sketch/bounty-board)** —
-  the bot behind this workflow: scans GitHub for fresh bounties, scores them,
-  publishes the best as issues, handles `/claim` from comments and pull requests,
-  tracks the 10% broker fee, auto-merges the claimant's pull request once the fee
-  is settled. Python, GitHub Actions, 63 pytest tests, ruff, hardened workflows.
+1. **Understand** — reproduction, logs, root cause.
+2. **Fix** — minimal, readable, maintainable patch.
+3. **Prove** — executed test and green CI. No exceptions.
+4. **Explain** — clear write-up a stranger can follow.
 
-## How I work
+## Services
 
-1. **Reproduce** — logs, a failing test, the exact conditions.
-2. **Fix** — minimal patch at the root cause, not at the symptom.
-3. **Prove** — executed test, green CI on the supported versions.
-4. **Explain** — plain write-up, what broke and why the patch is right.
+| Service | Concrete result | From |
+|---|---|---|
+| Bug diagnosis and fix (Python / Node.js / TypeScript) | Root cause identified, commented and tested patch | 10 USD |
+| Custom automation script | Scraping, API calls, file processing, bots — delivered ready to run | Free quote |
+| Code review | Findings ordered by severity with explained fixes | 15 USD |
+
+Payment terms are arranged privately once the scope is agreed — no wallet addresses on a public profile.
 
 ## Contact
 
-- Open an issue on [this profile](https://github.com/digitopia376-sketch/digitopia376-sketch/issues)
-  or on any repository above.
-- Bounty fees and services: Binance UID `747986613` or
-  [PayPal](https://www.paypal.com/ncp/payment/FB54J5R88RWFQ) (amount of your choice).
+- **Request**: [client form](https://github.com/digitopia376-sketch/digitopia376-sketch/issues/new?template=client-request.yml) or any issue on this profile.
+- **Reply**: free first opinion (likely cause, plan, fixed price) before any payment, in English or French.
 
-<p align="center">
-  <img src="github-contribution-grid-snake.svg" alt="Contribution grid snake animation" width="880" />
-</p>
+---
+
+<p align="center"><i>Senior Software Engineer — Python / Node.js / TypeScript · Open-source bounties · Automation</i></p>
