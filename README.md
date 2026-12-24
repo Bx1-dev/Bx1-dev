@@ -16,7 +16,9 @@ One rule: nothing is delivered without an executed test and a green CI run.
 
 - **[node-buffer-safe-concat](https://github.com/digitopia376-sketch/node-buffer-safe-concat)** ([npm](https://www.npmjs.com/package/node-buffer-safe-concat)) —
   `Buffer.concat` that keeps every byte when the destination crosses the 32-bit
-  offset boundary ([nodejs/node#55422](https://github.com/nodejs/node/issues/55422)).
+  offset boundary ([nodejs/node#55422](https://github.com/nodejs/node/issues/55422);
+  LTS backports open in [#68568](https://github.com/nodejs/node/pull/68568) and
+  [#68580](https://github.com/nodejs/node/pull/68580)).
   16 tests, CI on Node 20/22/24.
 - **[node-graceful-shutdown-tracker](https://github.com/digitopia376-sketch/node-graceful-shutdown-tracker)** ([npm](https://www.npmjs.com/package/node-graceful-shutdown-tracker)) —
   tracks in-flight async work so a process finishes it before exiting: `waitAll`,
