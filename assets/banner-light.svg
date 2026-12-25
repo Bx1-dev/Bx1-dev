@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" role="img" aria-label="Bx1 — I fix what other people gave up on.">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#d0d7de" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow" cx="20%" cy="35%" r="60%">
+      <stop offset="0" stop-color="#0969da" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#0969da" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="383" rx="12" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1199" height="383" rx="12" fill="url(#grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="383" rx="12" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="383" rx="12" fill="none" stroke="#d0d7de"/>
+  <rect x="1.5" y="1.5" width="96" height="2" rx="1" fill="#0969da"/>
+
+  <text x="60" y="54" font-size="10" letter-spacing="3.2" fill="#6e7781"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">PYTHON · NODE.JS · TYPESCRIPT</text>
+
+  <text x="56" y="152" font-size="92" font-weight="600" letter-spacing="-3.5" fill="#1f2328"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Bx1</text>
+
+  <line x1="60" y1="182" x2="560" y2="182" stroke="#d0d7de"/>
+
+  <text x="60" y="216" font-size="21" font-weight="600" fill="#1f2328"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">I fix what other people gave up on.</text>
+  <text x="60" y="244" font-size="14" fill="#59636e"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Root-cause patches, automation, open-source bounties.</text>
+  <text x="60" y="264" font-size="14" fill="#59636e"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Every fix ships with an executed test and a green CI run.</text>
+
+  <rect x="60" y="284" width="220" height="26" rx="5" fill="none" stroke="#d0d7de"/>
+  <text x="72" y="301" font-size="10.5" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">45 USD flat · pay when green</text>
+
+  <rect x="700" y="46" width="440" height="268" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="700" y="46" width="2" height="268" rx="1" fill="#0969da"/>
+
+  <text x="1116" y="70" font-size="9" letter-spacing="1.8" text-anchor="end" fill="#6e7781"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ci · main</text>
+
+  <g font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="724" y="104" fill="#0969da">$</text>
+    <text x="742" y="104" fill="#1f2328">python -m pytest -q</text>
+    <text x="724" y="132" fill="#1a7f37">117 passed</text>
+    <text x="812" y="132" fill="#6e7781">— 0 failed, 0 skipped</text>
+
+    <text x="724" y="168" fill="#0969da">$</text>
+    <text x="742" y="168" fill="#1f2328">python bot.py</text>
+    <text x="724" y="196" fill="#59636e">0 nouvelle(s) bounty(ies) · 102 au total</text>
+
+    <text x="724" y="232" fill="#0969da">$</text>
+    <text x="742" y="232" fill="#1f2328">git push</text>
+    <text x="724" y="260" fill="#1a7f37">✔ CI green</text>
+    <rect x="840" y="248" width="7" height="14" fill="#1a7f37"/>
+
+    <text x="724" y="294" font-size="10" fill="#6e7781">bounty-board · pytest · 117 collected</text>
+  </g>
+
+  <line x1="60" y1="330" x2="1140" y2="330" stroke="#d0d7de"/>
+
+  <text x="60" y="356" font-size="10.5" letter-spacing="1.0" fill="#59636e"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1f2328" font-weight="600">117</tspan> tests green   <tspan fill="#d0d7de">·</tspan>   <tspan fill="#1f2328" font-weight="600">8-stage</tspan> e2e, mutation-verified   <tspan fill="#d0d7de">·</tspan>   <tspan fill="#1f2328" font-weight="600">2</tspan> upstream PRs open   <tspan fill="#d0d7de">·</tspan>   scan every <tspan fill="#1f2328" font-weight="600">2.5 min</tspan></text>
+</svg>

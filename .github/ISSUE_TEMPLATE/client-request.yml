@@ -28,9 +28,9 @@ body:
     attributes:
       label: "Requested service"
       options:
-        - "Bug fix in Python / Node.js / TypeScript (from 10 USDT)"
-        - "Custom automation script (free quote)"
-        - "Code review (from 15 USDT)"
+        - "Bug fix in Python / Node.js / TypeScript — 45 USD flat"
+        - "Automation script — 45 USD flat"
+        - "Code review — 45 USD flat"
     validations:
       required: true
   - type: dropdown
@@ -38,19 +38,17 @@ body:
     attributes:
       label: "Planned budget"
       options:
-        - "10 USDT"
-        - "15 USDT"
-        - "20-50 USDT"
-        - "To discuss after the free analysis"
-  - type: dropdown
-    id: payment
+        - "45 USD flat — pay when the failing test turns green"
+        - "To discuss after the free first opinion"
+  - type: checkboxes
+    id: terms
     attributes:
-      label: "Payment method"
+      label: "Before you send"
       options:
-        - "USDT (BEP20) — 0x9e4b905E81B088C379b08596543B7f9c688f50a0"
-        - "Binance Pay — Pay ID 747986613"
-    validations:
-      required: true
+        - label: "I removed every secret from the logs and code I pasted (passwords, API keys, tokens)."
+          required: true
+        - label: "I understand the price is 45 USD flat, paid when the failing test turns green; payment details are agreed privately once the scope is written down."
+          required: true
   - type: textarea
     id: contact
     attributes:
