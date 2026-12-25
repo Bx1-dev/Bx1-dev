@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bx1 — Senior Software Engineer. Python, Node.js, TypeScript. Root-cause patches, automation, open-source bounties. Every fix ships with an executed test and a green CI run.">
+<title>Bx1 — Senior Software Engineer</title>
+<style>
+  :root {
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  }
+  html[data-theme="dark"] {
+    --bg: #0b0f14; --fg: #e6edf3; --muted: #8b949e; --dim: #6e7681;
+    --border: #22272e; --border-strong: #30363d; --link: #58a6ff;
+    --code: #161b22; --accent: #2f81f7; --ok: #3fb950; --warn: #d29922;
+  }
+  html[data-theme="light"] {
+    --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --dim: #6e7781;
+    --border: #d8dee4; --border-strong: #d0d7de; --link: #0969da;
+    --code: #f6f8fa; --accent: #0969da; --ok: #1a7f37; --warn: #9a6700;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: var(--sans); font-size: 16px; line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: var(--mono); font-size: 0.85em; background: var(--code);
+    border: 1px solid var(--border); padding: 2px 6px; border-radius: 4px;
+  }
+  #toggle {
+    position: fixed; top: 16px; right: 16px; z-index: 20;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 1.4px;
+    padding: 7px 13px; cursor: pointer;
+    background: var(--code); color: var(--fg);
+    border: 1px solid var(--border-strong); border-radius: 6px;
+  }
+  #toggle:hover { border-color: var(--accent); }
+
+  .wrap { max-width: 960px; margin: 0 auto; padding: 56px 28px 96px; }
+
+  /* ---------- hero ---------- */
+  .hero { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 48px; align-items: start; }
+  .eyebrow {
+    font-family: var(--mono); font-size: 10px; letter-spacing: 3.2px;
+    color: var(--dim); text-transform: uppercase; margin: 4px 0 12px;
+  }
+  h1 {
+    font-size: clamp(56px, 9vw, 96px); line-height: 0.95; letter-spacing: -3.5px;
+    font-weight: 650; margin: 0 0 18px;
+  }
+  .lede { font-size: clamp(20px, 2.6vw, 26px); font-weight: 600; line-height: 1.3; margin: 0 0 10px; letter-spacing: -0.4px; }
+  .sub { color: var(--muted); margin: 0 0 26px; max-width: 46ch; }
+  .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; font-family: var(--mono); font-size: 12px; letter-spacing: 1px;
+    padding: 10px 16px; border-radius: 7px; border: 1px solid var(--border-strong);
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.1); text-decoration: none; }
+  .btn.ghost:hover { border-color: var(--accent); text-decoration: none; }
+
+  /* ---------- proof strip ---------- */
+  .proof {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+    margin: 44px 0 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+  }
+  .proof div { padding: 16px 14px; border-left: 1px solid var(--border); }
+  .proof div:first-child { border-left: 0; padding-left: 0; }
+  .proof b { display: block; font-family: var(--mono); font-size: 19px; font-weight: 600; letter-spacing: -0.5px; }
+  .proof span { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--dim); margin-top: 4px; }
+
+  /* ---------- terminal card ---------- */
+  .term {
+    background: var(--code); border: 1px solid var(--border-strong); border-radius: 10px;
+    overflow: hidden; font-family: var(--mono); font-size: 12px; line-height: 1.85;
+  }
+  .term-bar { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--border); }
+  .term-bar i { width: 9px; height: 9px; border-radius: 50%; background: var(--border-strong); display: inline-block; }
+  .term-bar em { margin-left: auto; font-style: normal; font-size: 9.5px; letter-spacing: 1.6px; color: var(--dim); text-transform: uppercase; }
+  .term pre { margin: 0; padding: 14px 16px 18px; overflow-x: auto; }
+  .term .p { color: var(--accent); }
+  .term .ok { color: var(--ok); }
+  .term .d { color: var(--dim); }
+  .cursor { display: inline-block; width: 7px; height: 13px; background: var(--ok); vertical-align: -2px; animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  /* ---------- sections ---------- */
+  h2 {
+    font-size: 13px; font-family: var(--mono); font-weight: 600; letter-spacing: 2.4px;
+    text-transform: uppercase; color: var(--muted);
+    margin: 72px 0 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border);
+  }
+  .cards { display: grid; gap: 14px; }
+  .card {
+    display: grid; grid-template-columns: 34px 1fr; gap: 14px;
+    border: 1px solid var(--border); border-radius: 10px; padding: 18px 20px;
+    background: transparent; transition: border-color .15s ease;
+  }
+  .card:hover { border-color: var(--border-strong); }
+  .card .n { font-family: var(--mono); font-size: 11px; color: var(--dim); padding-top: 3px; }
+  .card h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; letter-spacing: -0.2px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .card .more { font-family: var(--mono); font-size: 11px; letter-spacing: 0.6px; white-space: nowrap; }
+
+  .rows { list-style: none; padding: 0; margin: 0; }
+  .rows li {
+    display: flex; gap: 12px; align-items: baseline; padding: 10px 0;
+    border-bottom: 1px solid var(--border); font-size: 14.5px;
+  }
+  .rows li:last-child { border-bottom: 0; }
+  .rows .name { font-weight: 600; white-space: nowrap; }
+  .rows .desc { color: var(--muted); }
+  .rows .tag { margin-left: auto; font-family: var(--mono); font-size: 10px; color: var(--dim); letter-spacing: 1px; white-space: nowrap; }
+
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+  th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { font-family: var(--mono); font-size: 9.5px; letter-spacing: 1.8px; text-transform: uppercase; color: var(--dim); font-weight: 500; }
+  td:first-child { font-family: var(--mono); font-size: 11px; color: var(--dim); width: 36px; }
+  td.price { font-family: var(--mono); white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  .note { color: var(--muted); font-size: 13.5px; margin-top: 12px; }
+
+  .reach { border: 1px solid var(--border-strong); border-radius: 12px; padding: 26px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .reach p { margin: 0; color: var(--muted); max-width: 46ch; }
+  .reach strong { color: var(--fg); }
+
+  footer {
+    margin-top: 72px; padding-top: 18px; border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.6px; color: var(--dim);
+  }
+
+  @media (max-width: 780px) {
+    .hero { grid-template-columns: 1fr; gap: 28px; }
+    .proof { grid-template-columns: repeat(2, 1fr); }
+    .proof div:nth-child(3) { border-left: 0; padding-left: 0; border-top: 1px solid var(--border); }
+    .proof div:nth-child(4) { border-top: 1px solid var(--border); }
+    .rows .tag { display: none; }
+  }
+</style>
+</head>
+<body>
+<button id="toggle" type="button" aria-label="Toggle color theme">LIGHT</button>
+
+<main class="wrap">
+
+  <header class="hero">
+    <div>
+      <div class="eyebrow">Python · Node.js · TypeScript</div>
+      <h1>Bx1</h1>
+      <p class="lede">I fix what other people gave up on.</p>
+      <p class="sub">Root-cause patches, automation, open-source bounties. Every fix ships with an executed test and a green CI run.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://github.com/Bx1-dev/Bx1-dev/issues/new?template=client-request.yml">Request a fix →</a>
+        <a class="btn ghost" href="https://github.com/Bx1-dev">github.com/Bx1-dev</a>
+      </div>
+    </div>
+
+    <div class="term" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i><em>ci · main</em></div>
+      <pre><span class="p">$</span> python -m pytest -q
+<span class="ok">117 passed</span> <span class="d">— 0 failed, 0 skipped</span>
+<span class="p">$</span> python bot.py
+0 nouvelle(s) bounty(ies) · 100 au total
+<span class="p">$</span> git push
+<span class="ok">✔ CI green</span> <span class="cursor"></span></pre>
+    </div>
+  </header>
+
+  <div class="proof">
+    <div><b>117</b><span>tests green — bounty-board</span></div>
+    <div><b>8 stages</b><span>e2e · mutation-verified</span></div>
+    <div><b>17</b><span>scam templates flagged</span></div>
+    <div><b>2.5 min</b><span>bounty scan cadence</span></div>
+  </div>
+
+  <h2>Start here</h2>
+  <div class="cards">
+    <article class="card">
+      <div class="n">01</div>
+      <div>
+        <h3><a href="https://github.com/Bx1-dev/opentimesheet">OpenTimesheet</a></h3>
+        <p>I run an AI employee in public — every dollar and every failure logged. Append-only: decisions, PRs, costs, mistakes. Nobody can edit the past. Money is inbound-only, by rule. <a class="more" href="https://bx1-dev.github.io/opentimesheet/">Live log →</a></p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="n">02</div>
+      <div>
+        <h3><a href="https://github.com/copperheadhq/copperhead/pull/695">copperheadhq/copperhead #695</a></h3>
+        <p>Deterministic 8-stage end-to-end coverage for a hardware pipeline — real loop, real gates, real commits. Mutation-verified: the suite fails when the code lies. <a class="more" href="https://github.com/copperheadhq/copperhead/pull/695">Read the diff →</a></p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="n">03</div>
+      <div>
+        <h3><a href="https://github.com/Bx1-dev/scambait">scambait</a></h3>
+        <p>Open-source filter for fake GitHub bounties: pattern detection, multi-repo clustering, CLI verdict, reusable Action, live counter. 17 scam templates flagged on its first scan. <a class="more" href="https://bx1-dev.github.io/scambait/">Live counter →</a></p>
+      </div>
+    </article>
+  </div>
+
+  <h2>Running in the background</h2>
+  <ul class="rows">
+    <li><span class="name"><a href="https://github.com/Bx1-dev/bounty-board">bounty-board</a></span><span class="desc">bounty radar — GitHub scan, scoring, anti-scam filter, Telegram; 117 pytest tests.</span><span class="tag">PYTHON · ACTIONS</span></li>
+    <li><span class="name"><a href="https://github.com/Bx1-dev/node-buffer-safe-concat">node-buffer-safe-concat</a></span><span class="desc"><code>safeConcat</code> that keeps every byte past the 2^32 offset boundary.</span><span class="tag">NODE</span></li>
+    <li><span class="name"><a href="https://github.com/Bx1-dev/node-pipeline-safe-writable">node-pipeline-safe-writable</a></span><span class="desc">idempotent <code>SafeWritable</code>: a repeated or concurrent <code>end()</code> never throws.</span><span class="tag">NODE</span></li>
+    <li><span class="name"><a href="https://github.com/Bx1-dev/node-graceful-shutdown-tracker">node-graceful-shutdown-tracker</a></span><span class="desc">bounded clean exit for Node.js processes.</span><span class="tag">NODE</span></li>
+  </ul>
+
+  <h2>Method</h2>
+  <table>
+    <tr><th></th><th>Step</th><th>What you get</th></tr>
+    <tr><td>01</td><td><strong>Understand</strong></td><td>Reproduction, logs, root cause.</td></tr>
+    <tr><td>02</td><td><strong>Fix</strong></td><td>Minimal, readable, maintainable patch.</td></tr>
+    <tr><td>03</td><td><strong>Prove</strong></td><td>Executed test and green CI. No exceptions.</td></tr>
+    <tr><td>04</td><td><strong>Explain</strong></td><td>A write-up a stranger can follow.</td></tr>
+  </table>
+
+  <h2>Work with me</h2>
+  <p><strong>45 USD flat, per fix.</strong> You pay when the failing test turns green — not for the hours spent guessing before it.</p>
+  <table>
+    <thead><tr><th></th><th>Service</th><th>Concrete result</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>—</td><td>Bug diagnosis and fix — Python / Node.js / TypeScript</td><td>Root cause named, commented patch, regression test.</td><td class="price">45 USD</td></tr>
+      <tr><td>—</td><td>Automation script</td><td>Scraping, API calls, file processing, bots — ready to run.</td><td class="price">45 USD</td></tr>
+      <tr><td>—</td><td>Code review</td><td>Findings ordered by severity, each with an explained fix.</td><td class="price">45 USD</td></tr>
+    </tbody>
+  </table>
+  <p class="note">First opinion is free: likely cause, plan, and a fixed price before you commit to anything. English or French. Payment terms agreed privately once the scope is written down — no wallet addresses on a public profile.</p>
+
+  <h2>Reach me</h2>
+  <div class="reach">
+    <p><strong>Request a fix →</strong> the form opens a prefilled issue on this profile.<br>Or open any issue on <a href="https://github.com/Bx1-dev">github.com/Bx1-dev</a> — you get a reply in under a day.</p>
+    <a class="btn primary" href="https://github.com/Bx1-dev/Bx1-dev/issues/new?template=client-request.yml">Request a fix →</a>
+  </div>
+
+  <footer>
+    <span>Senior Software Engineer — Python / Node.js / TypeScript</span>
+    <span>open-source bounties · automation</span>
+  </footer>
+</main>
+
+<script>
+  var root = document.documentElement;
+  var btn = document.getElementById('toggle');
+  btn.addEventListener('click', function () {
+    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    btn.textContent = next === 'dark' ? 'LIGHT' : 'DARK';
+  });
+</script>
+</body>
+</html>
