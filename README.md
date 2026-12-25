@@ -20,6 +20,8 @@
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
 </p>
 
 <p align="center">
@@ -47,7 +49,7 @@ Real pull requests, open right now in repositories I do not own. Read the diff.
 
 | Service | Concrete result | Price |
 |---|---|---|
-| **Bug fix** — Python / Node.js / TypeScript | Root cause named, commented patch, regression test | **45&nbsp;USD** |
+| **Bug fix** — Python / Node.js / TypeScript / C++ / Java | Root cause named, commented patch, regression test | **45&nbsp;USD** |
 | **Automation script** — scraping, API calls, file processing, bots | Delivered ready to run | **45&nbsp;USD** |
 | **Code review** | Findings ordered by severity, each with an explained fix | **45&nbsp;USD** |
 
@@ -89,4 +91,4 @@ Real pull requests, open right now in repositories I do not own. Read the diff.
 
 <a href="https://github.com/Bx1-dev/Bx1-dev/issues/new?template=client-request.yml"><b>Request a fix →</b></a> — the form opens a prefilled issue on this profile. Or open any issue on [github.com/Bx1-dev](https://github.com/Bx1-dev); you get a reply in under a day.
 
-<p align="center"><sub><b>Senior Software Engineer</b> — Python / Node.js / TypeScript · open-source bounties · automation</sub></p>
+<p align="center"><sub><b>Senior Software Engineer</b> — Python / Node.js / TypeScript / C++ / Java · open-source bounties · automation</sub></p>
