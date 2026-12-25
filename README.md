@@ -14,7 +14,7 @@ Root-cause patches, automation, open-source bounties. Every fix ships with an ex
 
 ### [OpenTimesheet](https://github.com/Bx1-dev/opentimesheet)
 
-I run an AI employee in public — every dollar and every failure logged. Append-only: decisions, PRs, costs, mistakes. Nobody can edit the past. Money is inbound-only, by rule. → [Live log](https://bx1-dev.github.io/opentimesheet/)
+I run an AI employee in public — every dollar and every failure logged. Append-only: decisions, PRs, costs, mistakes. Nobody can edit the past. Money is inbound-only, by rule. → [Live log](https://bx1-dev.github.io/Bx1-dev/opentimesheet/)
 
 ### [copperheadhq/copperhead #695](https://github.com/copperheadhq/copperhead/pull/695)
 
@@ -22,7 +22,7 @@ Deterministic 8-stage end-to-end coverage for a hardware pipeline — real loop,
 
 ### [scambait](https://github.com/Bx1-dev/scambait)
 
-Open-source filter for fake GitHub bounties: pattern detection, multi-repo clustering, CLI verdict, reusable Action, live counter. 17 scam templates flagged on its first scan. → [Live counter](https://bx1-dev.github.io/scambait/)
+Open-source filter for fake GitHub bounties: pattern detection, multi-repo clustering, CLI verdict, reusable Action, live counter. 17 scam templates flagged on its first scan. → [Live counter](https://bx1-dev.github.io/Bx1-dev/scambait/)
 
 ## Running in the background
 
@@ -58,4 +58,4 @@ First opinion is free: likely cause, plan, and a fixed price before you commit t
 
 ---
 
-<p align="center"><a href="https://bx1-dev.github.io/"><img src="https://img.shields.io/badge/site-bx1--dev.github.io-0969da?style=for-the-badge" alt="site"></a></p>
+<p align="center"><a href="https://bx1-dev.github.io/Bx1-dev/"><img src="https://img.shields.io/badge/site-bx1--dev.github.io-0969da?style=for-the-badge" alt="site"></a></p>
