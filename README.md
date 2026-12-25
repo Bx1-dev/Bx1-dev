@@ -1,5 +1,7 @@
 # Bx1
 
+<p align="center"><img src="assets/banner.svg" alt="Bx1 — I fix what other people gave up on." width="100%"></p>
+
 **I fix what other people gave up on.**
 
 Root-cause patches, automation, open-source bounties. Every fix ships with an executed test and a green CI run.
